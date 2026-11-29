@@ -8,4 +8,4 @@ For holding portfolio items for CS-499 Capstone Project
 
 
 
-Link to the portfolio with the Application Files: (https://github.com/AndrewPlanchet/andrewplanchet.github.io)
+Link to the portfolio with the Application Files: [andrewplanchet.github.io](https://github.com/AndrewPlanchet/andrewplanchet.github.io)
