@@ -11,4 +11,5 @@ For holding portfolio items for CS-499 Capstone Project
 <br>
 <br>
 
-Link to the portfolio with the Application Files: [andrewplanchet.github.io](https://github.com/AndrewPlanchet/andrewplanchet.github.io/blob/main/Mobile2App.zip)
+Link to the portfolio with the Application Files: [Mobile App Code](https://github.com/AndrewPlanchet/andrewplanchet.github.io/tree/main/MobileAppWeighToGo)
+
