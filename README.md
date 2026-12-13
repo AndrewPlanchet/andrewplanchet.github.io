@@ -35,10 +35,10 @@ I have gained a new strength in how I view data structures learning the true imp
 <br>
 <br>
 
-Link to the portfolio with the Application Files: [Mobile App Code](https://github.com/AndrewPlanchet/andrewplanchet.github.io/tree/main/MobileAppWeighToGo)
+**Link to the portfolio with the Application Files:** [Mobile App Code](https://github.com/AndrewPlanchet/andrewplanchet.github.io/tree/main/MobileAppWeighToGo)
 <br> 
 <br>
-Link to the portfolio with the original Application Files:[Original Mobile App Code](https://github.com/AndrewPlanchet/andrewplanchet.github.io/tree/main/Mobile2AppWeighToGo%20Original/Mobile2App)
+**Link to the portfolio with the original Application Files:** [Original Mobile App Code](https://github.com/AndrewPlanchet/andrewplanchet.github.io/tree/main/Mobile2AppWeighToGo%20Original/Mobile2App)
 
 <br>
 <br>
