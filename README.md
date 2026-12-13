@@ -8,6 +8,7 @@ I think the biggest strength I have shown is a security mindset and design decis
 <br>
 While making the app I was working on code that I had made many months previously, so it was almost like working on code that I did not write and instead working with another person’s code. I then had to update the entire app the biggest instance of me working with the code came with the messenger helper that was in a near complete state but needed to be updated to adjust for the security and to send messages to the actual phone numbers and to have an added token that determined if the person had accepted or rejected the messages when they first opened the app. In a similar fashion I had worked on an instructor’s environment that was almost like a home-made C++ blender and I was able to work within this environment to build a designed scene with the tools and functions provided this proves I can work within other environments and not just my own code. 
 <br>
+<br>
 The blender project can be found here: [Blender Project CS-330](https://github.com/AndrewPlanchet/CS-330/blob/main/7-1_FinalProject.zip)
 <br>
 <br>
