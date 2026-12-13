@@ -8,7 +8,7 @@ I think the biggest strength I have shown is a security mindset and design decis
 <br>
 While making the app I was working on code that I had made many months previously, so it was almost like working on code that I did not write and instead working with another person’s code. I then had to update the entire app the biggest instance of me working with the code came with the messenger helper that was in a near complete state but needed to be updated to adjust for the security and to send messages to the actual phone numbers and to have an added token that determined if the person had accepted or rejected the messages when they first opened the app. In a similar fashion I had worked on an instructor’s environment that was almost like a home-made C++ blender and I was able to work within this environment to build a designed scene with the tools and functions provided this proves I can work within other environments and not just my own code. 
 <br>
-The blender project can be found here: [Blender Project CS-330] (https://github.com/AndrewPlanchet/CS-330/blob/main/7-1_FinalProject.zip)
+The blender project can be found here: [Blender Project CS-330](https://github.com/AndrewPlanchet/CS-330/blob/main/7-1_FinalProject.zip)
 <br>
 <br>
 I want to be a software developer that will mainly be writing code and creating the applications following the plans made. For this app I made the designs, but I also brought them to life through coding the entire application. One area that I was super happy with how the design came to life while I coded it was the weight list on the main page having each item be a button and still keep its format and function properly to bring the user to the correct day and display the daily log. This was a one to one from the design and looked better than I even imagined when designing. 
@@ -107,10 +107,10 @@ Overall, this was a great refresher on the basics of design and syntax of coding
 Some of the code functionality can be scene in these videos and images of the app running in the IDE and on an actual phone: 
 <br>
 <br>
-[Phone Test] (https://youtu.be/blztU_cKNjY)
+[Phone Test](https://youtu.be/blztU_cKNjY)
 <br> 
 <br>
-[Functionality and Encryption Test] (https://youtu.be/blztU_cKNjY)
+[Functionality and Encryption Test](https://youtu.be/blztU_cKNjY)
 
 
 
