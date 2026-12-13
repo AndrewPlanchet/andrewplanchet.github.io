@@ -55,7 +55,7 @@ These updates hit a most of the course outcomes:
 <br>
 <br>
 
-1.	Design and evaluate computing solutions that solve a given problem using algorithmic principles and computer science practices and standards appropriate to its solution while managing the trade-offs involved in design choices.
+1.  Design and evaluate computing solutions that solve a given problem using algorithmic principles and computer science practices and standards appropriate to its solution while managing the trade-offs involved in design choices.
 
 
 This was done by recreating the data structure of the database and making it an outer hash map and an inner search tree. Along with this an algorithm was used to calculate calories burned using the user’s height, weight, and steps. The main purpose of this was to allow for the Daily log that would display daily stats held by the inner tree which was found by searching through the outer hash map to get the user then down the tree to get the date.
@@ -67,7 +67,7 @@ This was done by recreating the data structure of the database and making it an 
 
 <br> 
 <br>
-2.	Demonstrate an ability to use well-founded and innovative techniques, skills, and tools in computing practices for the purpose of implementing computer solutions that deliver value and accomplish industry-specific goals.
+2.  Demonstrate an ability to use well-founded and innovative techniques, skills, and tools in computing practices for the purpose of implementing computer solutions that deliver value and accomplish industry-specific goals.
 
 <br>
 <br>
@@ -80,7 +80,7 @@ The entire upgrade from the new step counter to the updated database and improve
 
 
 
-3.	Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.
+3.  Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.
 <br>
 I worked with encryption and decryption to store private information such as passwords and phone numbers. The passwords are simply hashed and stored in the database while the phone numbers need to be encrypted but then decrypted for future use. This was implemented into the code so that when the data is at rest it is encrypted and kept safe even with a database breach.
 <br>
@@ -89,7 +89,7 @@ I worked with encryption and decryption to store private information such as pas
 <br>
 <br>   
 <br>
-5.	Employ strategies for building collaborative environments that enable diverse audiences to support organizational decision-making in the field of computer science.  
+4.  Employ strategies for building collaborative environments that enable diverse audiences to support organizational decision-making in the field of computer science.  
 
 <br>
 <br>
